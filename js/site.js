@@ -244,9 +244,9 @@ function Masthead({ newest, onOpen, onNavigate }) {
     h('div', { style: { display: 'flex', gap: 'var(--space-8)', alignItems: 'flex-start', justifyContent: 'space-between', flexWrap: 'wrap' } },
       h('div', { style: { flex: '1 1 420px' } },
         h('span', { className: 'fq-label' }, 'Frequently Answered by Quinn'),
-        h('h1', { style: { marginTop: 'var(--space-4)', fontSize: 'var(--text-4xl)', fontWeight: 600, maxWidth: '18ch' } }, "it was on my mind so i'm putting it on yours"),
+        h('h1', { style: { marginTop: 'var(--space-4)', fontSize: 'var(--text-4xl)', fontWeight: 600, maxWidth: '18ch' } }, "It's on my mind so I'm putting it on yours too"),
         h('p', { style: { marginTop: 'var(--space-5)', maxWidth: '48ch', fontSize: 'var(--text-md)', color: 'var(--text-muted)' } },
-          'A compilation of my inner monologues, just better organized (kinda). Written whenever I feel like it, read whenever you feel like it.'),
+          "Letters from me to you on the things I've been thinking about. Share, laugh, agree, disagree; it's all good with me as long as you're having fun! Written whenever I feel like it, read whenever you feel like it."),
         h('div', { style: { display: 'flex', gap: 'var(--space-4)', marginTop: 'var(--space-6)', flexWrap: 'wrap' } },
           newest
             ? h(Button, { variant: 'primary', onClick: () => onOpen(newest.number) }, 'Start with no. ' + pad(newest.number))
