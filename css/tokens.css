@@ -1,0 +1,122 @@
+/* Frequinntly design tokens. Source of truth: tokens.json in the Frequinntly Design System. */
+:root, [data-theme="light"] {
+  --bonbon-500: #f1a9cf;
+  --cotton-candy-500: #ffa9d6;
+  --melon-500: #fea56a;
+  --tides-500: #85d9e9;
+  --navy-700: #012169;
+  --stalactite-050: #f7f6f3;
+  --paper-050: #f9f2ec;
+  --paper-100: #f3e9e0;
+  --paper-200: #e7dbd0;
+  --wax-500: #f4aaca;
+  --wax-600: #e392b4;
+  --wax-700: #c9738f;
+  --bonbon-100: #fdeef6;
+  --bonbon-200: #f9d7e8;
+  --bonbon-300: #f5c2dc;
+  --bonbon-700: #d5749f;
+  --navy-900: #01144a;
+  --navy-500: #2a4a8c;
+  --navy-300: #7d93bd;
+  --navy-100: #d5dcea;
+  --melon-100: #ffeadb;
+  --melon-700: #d97c3c;
+  --tides-100: #e2f6fa;
+  --tides-700: #3f9db2;
+  --text-body: var(--navy-900);
+  --text-heading: var(--navy-700);
+  --text-muted: var(--navy-500);
+  --text-faint: var(--navy-300);
+  --text-on-dark: var(--paper-050);
+  --text-link: var(--wax-700);
+  --text-link-hover: var(--navy-700);
+  --surface-page: var(--paper-050);
+  --surface-card: #fffefc;
+  --surface-sunken: var(--paper-100);
+  --surface-accent: var(--bonbon-100);
+  --surface-ink: var(--navy-700);
+  --surface-envelope: var(--paper-100);
+  --border-hairline: var(--paper-200);
+  --border-strong: var(--navy-700);
+  --border-accent: var(--bonbon-300);
+  --seal-wax: var(--wax-500);
+  --seal-wax-rim: var(--wax-600);
+  --seal-emboss: #fedae8;
+  --accent-primary: var(--bonbon-500);
+  --accent-secondary: var(--tides-500);
+  --accent-tertiary: var(--melon-500);
+  --highlight-pink: var(--bonbon-200);
+  --highlight-melon: var(--melon-100);
+  --highlight-tides: var(--tides-100);
+  --focus-ring: var(--navy-700);
+  --shadow-none: none;
+  --shadow-paper: 0 1px 0 rgba(1,33,105,.06), 0 1px 3px rgba(1,33,105,.06);
+  --shadow-card: 0 2px 8px rgba(1,33,105,.07);
+  --shadow-lifted: 0 8px 24px rgba(1,33,105,.10);
+  --shadow-seal: 0 3px 8px rgba(201,115,143,.38);
+  --shadow-inset-fold: inset 0 1px 0 rgba(255,255,255,.7);
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+  --page-max: 1120px;
+  --column-max: 720px;
+  --radius-none: 0;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-pill: 999px;
+  --radius-seal: 50%;
+  --text-2xs: 12px;
+  --text-xs: 13px;
+  --text-sm: 15px;
+  --text-base: 19px;
+  --text-md: 21px;
+  --text-lg: 26px;
+  --text-xl: 33px;
+  --text-2xl: 42px;
+  --text-3xl: 54px;
+  --text-4xl: 68px;
+  --text-5xl: 86px;
+  --leading-tight: 1.06;
+  --leading-snug: 1.2;
+  --leading-normal: 1.4;
+  --leading-body: 1.62;
+  --leading-loose: 1.8;
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.04em;
+  --tracking-caps: 0.14em;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --measure-prose: 66ch;
+  --measure-narrow: 46ch;
+  --font-body: "Times New Roman", Times, serif;
+  --font-display: "Playfair Display", "Times New Roman", serif;
+  --font-mono: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-stamp: "Special Elite", "Courier New", monospace;
+}
+.display-h1 { font-family: var(--font-display); font-size: 54px; line-height: 1.06; font-weight: 600; letter-spacing: -0.02em; }
+.display-subhead { font-family: var(--font-display); font-size: 33px; line-height: 1.1; font-weight: 500; }
+.display-h2 { font-family: var(--font-display); font-size: 33px; line-height: 1.06; font-weight: 600; letter-spacing: -0.02em; }
+.display-h3 { font-family: var(--font-display); font-size: 26px; line-height: 1.06; font-weight: 600; letter-spacing: -0.02em; }
+.display-h4 { font-family: var(--font-display); font-size: 21px; line-height: 1.06; font-weight: 600; letter-spacing: -0.02em; }
+.signature { font-family: var(--font-display); font-size: 21px; font-style: italic; }
+.body { font-family: var(--font-body); font-size: 19px; line-height: 1.62; font-weight: 400; }
+.body-small { font-family: var(--font-body); font-size: 15px; line-height: 1.62; font-weight: 400; }
+.label { font-family: var(--font-mono); font-size: 12px; font-weight: 400; letter-spacing: 0.14em; }
+.ui-text { font-family: var(--font-mono); font-size: 15px; font-weight: 400; }
+.stamp { font-family: var(--font-stamp); font-size: 13px; line-height: 1.1; letter-spacing: 0.04em; }
+.stamp-sub { font-family: var(--font-stamp); font-size: 10px; line-height: 1.1; letter-spacing: 0.14em; }

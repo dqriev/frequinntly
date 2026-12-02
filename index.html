@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>frequinntly</title>
+<meta name="description" content="Frequently Answered by Quinn. Letters about the things I can't stop thinking about: advice, opinions, and the occasional list of things I love.">
+<link rel="icon" type="image/png" href="assets/logo-heart-q.png">
+<link rel="apple-touch-icon" href="assets/logo-heart-q.png">
+<meta name="theme-color" content="#f9f2ec">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="frequinntly">
+<meta property="og:title" content="Frequently Answered by Quinn">
+<meta property="og:description" content="Letters about the things I can't stop thinking about.">
+<meta property="og:url" content="https://frequinntly.com/">
+<meta property="og:image" content="https://frequinntly.com/assets/wax-seal-heart-transparent.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+<style>#root{min-height:100vh}.boot{padding:96px 32px;text-align:center}</style>
+</head>
+<body>
+<div id="root"><p class="fq-label boot">Opening the envelope</p></div>
+<noscript><p class="boot">frequinntly needs JavaScript turned on to open its letters.</p></noscript>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js" crossorigin="anonymous"></script>
+<script>window.FQ_ASSET_BASE = "assets/";</script>
+<script src="js/components.js"></script>
+<script src="content/letters.js"></script>
+<script src="js/site.js"></script>
+<script>
+{
+  const root = document.getElementById('root');
+  if (window.App) {
+    ReactDOM.createRoot(root).render(React.createElement(window.App));
+  } else {
+    root.innerHTML = '<p class="fq-label boot">Something went wrong opening the site. Try reloading.</p>';
+  }
+}
+</script>
+</body>
+</html>
